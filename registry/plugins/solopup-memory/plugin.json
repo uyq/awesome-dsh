@@ -1,0 +1,41 @@
+{
+  "name": "solopup-memory",
+  "repository": "https://github.com/OakcoderX/solopup-memory",
+  "website": "https://oakcoderx.github.io/solopup-memory/articles/04-dsh-fish-memory-029.html",
+  "description": "Source-linked project text memory for native DeepSeek Harness sessions. The preview separates seven-day workspace notes from durable project rules and keeps revision history.",
+  "type": [
+    "plugin"
+  ],
+  "categories": [
+    "memory"
+  ],
+  "capabilities": [
+    "persistent-memory",
+    "source-citations",
+    "workspace-scoping"
+  ],
+  "runtime": [
+    "dsh"
+  ],
+  "language": [
+    "javascript"
+  ],
+  "license": "MIT",
+  "status": "beta",
+  "official": false,
+  "maintained": true,
+  "version": "0.29.0-beta.2",
+  "install": {
+    "method": "npm",
+    "command": "dsh plugin --profile desktop add solopup-memory@0.29.0-beta.2 --ignore-scripts"
+  },
+  "tags": [
+    "memory",
+    "project-memory"
+  ],
+  "source": "maintainer-submission",
+  "verification": {
+    "listed_by_source": false,
+    "repository_url_checked": true
+  }
+}
